@@ -1,0 +1,9 @@
+node_modules/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+.opencode/context-keeper.json
+.env
+.env.*
+!.env.example
